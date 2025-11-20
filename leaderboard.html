@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyrrusArena - Leaderboard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">CyrrusArena</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tournaments.html">Tournaments</a></li>
+        <li><a href="leaderboard.html">Leaderboard</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+      <button class="cta-btn">Create Tournament</button>
+      <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+    </nav>
+  </header>
+
+  <section class="leaderboard">
+    <h1>Leaderboard</h1>
+    <select id="game-filter">
+      <option>All Games</option>
+      <option>BGMI</option>
+      <option>Valorant</option>
+      <option>MLBB</option>
+      <option>Free Fire</option>
+    </select>
+    <table id="leaderboard-table">
+      <thead>
+        <tr>
+          <th>Rank</th>
+          <th>Player Name</th>
+          <th>Wins</th>
+          <th>Earnings</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Dynamically loaded via JS -->
+      </tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p>Made with ❤ by Vedant & Team Cyrrus.</p>
+    <div class="social-links">
+      <a href="#">YouTube</a> <a href="#">Discord</a> <a href="#">Instagram</a>
+    </div>
+    <p>&copy; 2025 CyrrusArena</p>
+  </footer>
+
+  <script src="js/leaderboard.js"></script>
+</body>
+</html>

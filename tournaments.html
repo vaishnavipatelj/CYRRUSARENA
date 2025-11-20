@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyrrusArena - Tournaments</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">CyrrusArena</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tournaments.html">Tournaments</a></li>
+        <li><a href="leaderboard.html">Leaderboard</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+      <button class="cta-btn">Create Tournament</button>
+      <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+    </nav>
+  </header>
+
+  <section class="tournaments-page">
+    <h1>Tournaments</h1>
+    <div class="filters">
+      <input type="text" id="search" placeholder="Search tournaments...">
+      <select id="game-filter">
+        <option>All Games</option>
+        <option>BGMI</option>
+        <option>Valorant</option>
+        <option>MLBB</option>
+        <option>Free Fire</option>
+      </select>
+    </div>
+    <div class="tournament-grid" id="tournament-grid">
+      <!-- Dynamically loaded via JS -->
+    </div>
+  </section>
+
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h2 id="modal-title"></h2>
+      <p id="modal-details"></p>
+      <button class="btn-primary" onclick="joinTournament()">Join Tournament</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>Made with ❤ by Vedant & Team Cyrrus.</p>
+    <div class="social-links">
+      <a href="#">YouTube</a> <a href="#">Discord</a> <a href="#">Instagram</a>
+    </div>
+    <p>&copy; 2025 CyrrusArena</p>
+  </footer>
+
+  <script src="js/tournaments.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyrrusArena - Host Tournament</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">CyrrusArena</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tournaments.html">Tournaments</a></li>
+        <li><a href="leaderboard.html">Leaderboard</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+      <button class="cta-btn">Create Tournament</button>
+      <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+    </nav>
+  </header>
+
+  <section class="host-form">
+    <h1>Host a Tournament</h1>
+    <form id="tournament-form">
+      <input type="text" id="name" placeholder="Tournament Name" required>
+      <select id="game" required>
+        <option>BGMI</option>
+        <option>Valorant</option>
+        <option>MLBB</option>
+        <option>Free Fire</option>
+      </select>
+      <select id="mode" required>
+        <option>Solo</option>
+        <option>Duo</option>
+        <option>Squad</option>
+      </select>
+      <input type="number" id="entryFee" placeholder="Entry Fee (₹)" required>
+      <input type="number" id="prizePool" placeholder="Prize Pool (₹)" required>
+      <input type="datetime-local" id="date" required>
+      <textarea id="description" placeholder="Description / Rules" required></textarea>
+      <button type="submit" class="btn-primary">Create Tournament</button>
+    </form>
+    <div id="success-message" style="display:none;">Tournament created successfully!</div>
+  </section>
+
+  <footer>
+    <p>Made with ❤ by Vedant & Team Cyrrus.</p>
+    <div class="social-links">
+      <a href="#">YouTube</a> <a href="#">Discord</a> <a href="#">Instagram</a>
+    </div>
+    <p>&copy; 2025 CyrrusArena</p>
+  </footer>
+
+  <script src="js/host.js"></script>
+</body>
+</html>
